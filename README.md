@@ -236,11 +236,11 @@ go test ./...
 **RU**
 
 - Только чтение (GET); создание, изменение и удаление объектов не поддерживаются
-- Встроенная авторизация отсутствует — access token получается через [vitamin.tool](https://vitamin.tool)
+- Встроенная авторизация отсутствует — access token получается через [vitamin.tool](https://vitamin.tools)
 - Официальная документация API: [VK Ads API](https://ads.vk.com/en/help/features/help_api)
 
 **EN**
 
 - Read-only (GET); create, update, and delete operations are not supported
-- No built-in authorization — the access token is obtained via [vitamin.tool](https://vitamin.tool)
+- No built-in authorization — the access token is obtained via [vitamin.tool](https://vitamin.tools)
 - Official API documentation: [VK Ads API](https://ads.vk.com/en/help/features/help_api)
